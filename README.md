@@ -41,20 +41,6 @@ A few repositories that reflect what I'm practising and building:
 | [NumPy](https://github.com/mayuridhavalikar111-oss/numpy) | Practice with NumPy and numerical computing. |
 | [Python](https://github.com/mayuridhavalikar111-oss/python) | Python learning exercises and programs. |
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mayuridhavalikar111-oss&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="Mayuri's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayuridhavalikar111-oss&layout=compact&hide_border=true&theme=default" alt="Most used programming languages" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=mayuridhavalikar111-oss&hide_border=true&theme=default)](https://git.io/streak-stats)
-
-</div>
 
 ## 🤝 Let's Connect
 
