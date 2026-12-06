@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Mayuri Dhavalikar 👋
 
-<!--
-**mayuridhavalikar111-oss/mayuridhavalikar111-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student
+Aspiring Software Developer
 
-Here are some ideas to get you started:
+Learning by building, solving problems,
+and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ABOUT ME
+
+I'm a Computer Science Engineering student
+interested in programming, problem-solving,
+and software development.
+
+🌱 Currently learning: C++, DSA, Python and SQL.
+💻 Working with: C, C++, Python.
+🔍 Exploring: Problem-solving and computer vision.
+🎯 Goal: Strengthen my programming fundamentals.
