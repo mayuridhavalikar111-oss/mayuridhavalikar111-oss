@@ -9,10 +9,9 @@ and exploring new technologies.
 ABOUT ME
 
 I'm a Computer Science Engineering student
-interested in programming, problem-solving,
-and software development.
+interested in programming and problem-solving.
 
 🌱 Currently learning: C++, DSA, Python and SQL.
-💻 Working with: C, C++, Python.
+💻 Working with: C++, Python.
 🔍 Exploring: Problem-solving and computer vision.
-🎯 Goal: Strengthen my programming fundamentals.
+🎯 Goal: Strengthen my programming fundamentals and DSA.
