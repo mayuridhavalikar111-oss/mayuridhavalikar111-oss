@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mayuri Dhavalikar 👋
+# Hi, I'm Mayuri Dhavalikar 
 
 ### Computer Science Engineering Student | Aspiring Software Developer
 
@@ -51,6 +51,6 @@ A few repositories that reflect what I'm practising and building:
 
 <div align="center">
 
-*Thanks for visiting my profile! I'm always learning, improving, and building something new. 🌱*
+*Thanks for visiting my profile! 
 
 </div>
