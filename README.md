@@ -2,7 +2,7 @@
 
 # Hi, I'm Mayuri Dhavalikar 
 
-### Computer Science Engineering Student | Aspiring Software Developer
+### Computer Science Engineering Student
 
 Learning by building, solving problems, and exploring new technologies.
 
